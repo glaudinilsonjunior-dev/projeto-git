@@ -8,6 +8,7 @@ https://glaudinilsonjunior-dev.github.io/projeto-git/
 linguagens que usei!
 
 ● HTML
+
 ● CSS
 
 ![Banner do Projeto]
