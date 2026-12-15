@@ -5,6 +5,11 @@ Página desenvolvida para divulgar a causa de resgate e proteção animal.
 
 https://glaudinilsonjunior-dev.github.io/projeto-git/
 
+linguagens que usei!
+
+● HTML
+● CSS
+
 ![Banner do Projeto]
 
 <img width="1920" height="921" alt="Captura de tela 2026-12-14 223425" src="https://github.com/user-attachments/assets/94ee2df5-1ffd-43c2-ad8f-625af3dcdbf5" />
