@@ -1,17 +1,47 @@
-# Resgate de Animais
-projeto dev
+# **Resgate de Animais - SUIPA**
 
-Página desenvolvida para divulgar a causa de resgate e proteção animal.
+## **Sobre**
+
+Página criada no curso DevMedia, sobre **Resgate de Animais** e o trabalho da **SUIPA**.
+
+### Tecnologias | Projeto | Layout | Aprendizados
+
+<img src="banner.jpg.png">
+
+## 🌐 **Como acessar a página**
 
 https://glaudinilsonjunior-dev.github.io/projeto-git/
 
-linguagens que usei!
+## 🚀 **Tecnologias utilizadas**
 
-● HTML
+O projeto foi desenvolvido utilizando as seguintes tecnologias
 
-● CSS
+- **HTML :** Estruturação semântica do conteúdo, textos e imagens.
 
-preview-navegador.png
+- **CSS :** Estilização, cores, alinhamento e layout responsivo.
 
-<img width="1920" height="921" alt="Captura de tela 2026-12-14 223425" src="https://github.com/user-attachments/assets/94ee2df5-1ffd-43c2-ad8f-625af3dcdbf5" />
-<img width="1920" height="910" alt="Captura de tela 2026-12-14 223723" src="https://github.com/user-attachments/assets/a625a850-58a4-4a72-8267-8cd78a520256" />
+- **Git e GitHub :** versionamneto de código e hospedagem.
+
+## 📁 **Layout**
+
+A página segue o wireframe fornecido pela DevMedia: Título e subtítulo, imagem de destaque, três blocos de conteúdo, chamada com link para o site da SUIPA e rodapé.
+
+![alt text](layout_resgate.png)
+
+## 📚 **Aprendizados**
+
+Durante o desenvolvimento deste projeto, coloquei em prática conceitos fundamentais de desenvolvimento web front-end:
+
+### Estruturação com HTML5
+
+- _Semântica e Textos:_ Uso de tags de título (<h1>, <h2>), parágrafos (<p>) e divisões de bloco (<div>) para organizar o cabeçalho, o corpo principal e o rodapé.
+- _Mídia e Acessibilidade:_ Inserção de imagens (<img>) com atributos de caminho (src) e descrição alternativa (alt).
+- _Navegação e Links:_ Criação de links externos e internos (<a> com href e target="\_blank") para redirecionar à página da SUIPA e navegar entre páginas.
+
+### Estilização com CSS3
+
+- _Layout e Centralização:_ Uso de largura máxima (max-width) e margens automáticas (margin: auto) para criar o cartão branco centralizado sobre o fundo colorido.
+- _Cores e Contraste:_ Aplicação de cores de fundo (background-color) para diferenciar o topo escuro, o fundo azul e o container principal.
+- _Tipografia e Espaçamento:_ Ajuste de fontes (font-family, font-size), alinhamento de texto (text-align) e espaçamentos internos (padding) e externos (margin).
+- _Acabamento Visual:_ Estilização de imagens (ajustando width e bordas) para manter a proporção e harmonia no layout.
+
