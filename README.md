@@ -1,4 +1,4 @@
-# projeto-git
+# Resgate de Animais
 projeto dev
 
 Página desenvolvida para divulgar a causa de resgate e proteção animal.
